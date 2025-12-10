@@ -1,0 +1,6 @@
+customhost = "employee.cnxvyg3bbbhl.us-east-1.rds.amazonaws.com"
+customuser = "aws_user"
+custompass = "Bait3273"
+customdb = "employee"
+custombucket = "lynettelohzhikei-employee "
+customregion = "us-east-1"
